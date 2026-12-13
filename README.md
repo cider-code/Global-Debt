@@ -2,7 +2,7 @@
 
 A Power BI dashboard that tracks 70+ years of debt across 190 countries, comparing government, private, household and corporate debt as a share of GDP.
 
-![Dashboard preview](images/dashboard.png)
+![Dashboard preview](https://github.com/cider-code/Global-Debt/blob/main/Global%20debt.png)
 
 ## Why I built this
 
